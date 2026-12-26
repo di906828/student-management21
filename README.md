@@ -1,1 +1,2 @@
-# student-management21
+# student-management21 
+Managed by students
